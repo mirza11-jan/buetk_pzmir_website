@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Courses - UET Khuzdar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="../image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu"
+                        class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md">
+                        <a href="registeration.html" class="block px-4 py-2 hover:bg-gray-100">Profile</a>
+                        <a href="setting.html" class="block px-4 py-2 hover:bg-gray-100">Settings</a>
+                        <a href="logout.html" class="block px-4 py-2 hover:bg-gray-100">Logout</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Page Title -->
+  <section class="bg-blue-100 py-12 text-center">
+    <h2 class="text-4xl font-bold mb-2">My Courses</h2>
+    <p class="text-lg text-gray-700">Here are the courses you are currently enrolled in.</p>
+  </section>
+
+  <!-- Course List -->
+  <main class="container mx-auto py-10 px-4 grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+    
+    <!-- Course Card -->
+    <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold text-blue-800 mb-2">Computer Programming</h3>
+      <p class="text-gray-600">Learn the fundamentals of C++ programming, logic building, and algorithms.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold text-blue-800 mb-2">Software Engineering</h3>
+      <p class="text-gray-600">Explore the software development lifecycle, design principles, and project management.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold text-blue-800 mb-2">Data Structures</h3>
+      <p class="text-gray-600">Study linked lists, stacks, queues, trees, and graph algorithms.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold text-blue-800 mb-2">Database Systems</h3>
+      <p class="text-gray-600">Understand relational databases, SQL queries, and data modeling.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold text-blue-800 mb-2">Artificial Intelligence</h3>
+      <p class="text-gray-600">Get started with AI concepts, machine learning basics, and applications.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold text-blue-800 mb-2">Operating Systems</h3>
+      <p class="text-gray-600">Dive into processes, memory management, and OS architectures.</p>
+    </div>
+
+  </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white p-4 text-center">
+        &copy; 2025 University. All rights reserved.
+        <div class="bg-blue-900 p-4 rounded space-y-2 text-sm">
+            <p>📧 <strong>Email:</strong> <a href="#" class="text-blue-600 hover:underline">BUETK@.edu.pk</a></p>
+            <p>📞 <strong>Phone:</strong> <a href="#" class="text-blue-600 hover:underline">+92 841 200001</a></p>
+            <p>📍 <strong>Address:</strong> BUET Khuzdar, Khuzdar, Balochistan, Pakistan</p>
+        </div>
+    </footer>
+
+  <!-- Dropdown Menu Script -->
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('dropdownMenu').classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>University Library</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+ <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="./image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu"
+                        class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md overflow-hidden">
+                        <a href="SignUp.html" class="block px-4 py-2 hover:bg-gray-100">SignUp</a>
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">login</a>
+                        
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Hero -->
+  <section class="bg-blue-100 py-10 text-center">
+    <h2 class="text-4xl font-bold text-blue-900">Welcome to the Digital Library</h2>
+    <p class="text-lg text-gray-700 mt-2">Explore books, journals, and research archives online.</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container mx-auto my-12 flex flex-col md:flex-row gap-8 px-4">
+
+    <!-- Left Column: Books and Search -->
+    <section class="flex-1">
+      <!-- Search Bar -->
+      <div class="mb-6">
+        <input
+          type="text"
+          placeholder="Search books, authors, ISBN..."
+          class="w-full px-4 py-2 border border-gray-300 rounded shadow focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+      </div>
+
+      <!-- Featured Books Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Book Card -->
+        <div class="bg-white p-4 rounded shadow hover:shadow-md transition">
+          <h3 class="text-xl font-semibold text-blue-800">Artificial Intelligence</h3>
+          <p class="text-gray-600 mt-2">Author: Stuart Russell</p>
+          <p class="text-sm text-gray-500 mt-1">Category: Computer Science</p>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow hover:shadow-md transition">
+          <h3 class="text-xl font-semibold text-blue-800">Principles of Marketing</h3>
+          <p class="text-gray-600 mt-2">Author: Philip Kotler</p>
+          <p class="text-sm text-gray-500 mt-1">Category: Business</p>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow hover:shadow-md transition">
+          <h3 class="text-xl font-semibold text-blue-800">Modern Biology</h3>
+          <p class="text-gray-600 mt-2">Author: Sylvia Mader</p>
+          <p class="text-sm text-gray-500 mt-1">Category: Life Sciences</p>
+        </div>
+
+        <!-- Add more books as needed -->
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="md:w-1/3 bg-white rounded shadow p-6">
+      <!-- Library Hours -->
+      <h3 class="text-xl font-bold mb-4 text-blue-800">Library Hours</h3>
+      <ul class="text-gray-700 mb-6">
+        <li>📅 Mon - Fri: 8:00 AM – 8:00 PM</li>
+        <li>📅 Saturday: 9:00 AM – 5:00 PM</li>
+        <li>📅 Sunday: Closed</li>
+      </ul>
+
+      <!-- Rules -->
+      <h3 class="text-xl font-bold mb-4 text-blue-800">Library Rules</h3>
+      <ul class="list-disc pl-5 text-gray-700 mb-6">
+        <li>Maintain silence</li>
+        <li>Carry valid ID card</li>
+        <li>No food or drinks inside</li>
+        <li>Return books on time</li>
+      </ul>
+
+      <!-- Quick Links -->
+      <h3 class="text-xl font-bold mb-4 text-blue-800">Quick Links</h3>
+      <ul class="space-y-2 text-blue-600">
+        <li><a href="#" class="hover:underline">Digital Archive</a></li>
+        <li><a href="#" class="hover:underline">Journal Access</a></li>
+        <li><a href="#" class="hover:underline">Library Account</a></li>
+        <li><a href="#" class="hover:underline">Contact Librarian</a></li>
+      </ul>
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white p-4 text-center">
+        &copy; 2025 University. All rights reserved.
+        <div class="bg-blue-900 p-4 rounded space-y-2 text-sm">
+  <p>📧 <strong>Email:</strong> <a href="#" class="text-blue-600 hover:underline">BUETK@.edu.pk</a></p>
+  <p>📞 <strong>Phone:</strong> <a href="#" class="text-blue-600 hover:underline">+92 841 200001</a></p>
+  <p>📍 <strong>Address:</strong> BUET Khuzdar, Khuzdar, Balochistan, Pakistan</p>
+</div>
+    </footer>
+
+</body>
+</html>

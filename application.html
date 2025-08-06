@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>University Application Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+ <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="../image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu"
+                        class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md">
+                        <a href="SignUp.html" class="block px-4 py-2 hover:bg-gray-100">SignUp</a>
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">login</a>
+                        
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-100 py-10 text-center">
+    <h2 class="text-4xl font-bold text-blue-900">Apply and Join Uet Khuzdar</h2>
+    <p class="text-lg text-gray-700 mt-2">Fill out the form below to begin your application</p>
+  </section>
+
+  <!-- Application Form -->
+  <main class="container mx-auto px-4 py-12 max-w-3xl bg-white shadow-md rounded">
+    <form class="space-y-6">
+      <!-- Full Name -->
+      <div>
+        <label class="block font-medium mb-1">Full Name</label>
+        <input type="text" required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500" />
+      </div>
+
+      <!-- Email & Phone -->
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label class="block font-medium mb-1">Email</label>
+          <input type="email" required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div>
+          <label class="block font-medium mb-1">Phone Number</label>
+          <input type="tel" required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500" />
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div>
+        <label class="block font-medium mb-1">Address</label>
+        <textarea rows="3" required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+
+      <!-- Program Selection -->
+      <div>
+        <label class="block font-medium mb-1">Program Applying For</label>
+        <select required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500">
+          <option value="">-- Select Program --</option>
+          <option value="cs">BSc Computer Science</option>
+          <option value="bba">BBA Business Administration</option>
+          <option value="english">BA English Literature</option>
+          <option value="bio">BS Biological Sciences</option>
+        </select>
+      </div>
+
+      <!-- Gender & DOB -->
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label class="block font-medium mb-1">Gender</label>
+          <select required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500">
+            <option value="">-- Select Gender --</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-medium mb-1">Date of Birth</label>
+          <input type="date" required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500" />
+        </div>
+      </div>
+
+      <!-- Academic Info -->
+      <div>
+        <label class="block font-medium mb-1">Last Qualification</label>
+        <input type="text" placeholder="e.g., HSSC / A-Levels" required class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-2 focus:ring-blue-500" />
+      </div>
+
+      <!-- File Upload -->
+      <div>
+        <label class="block font-medium mb-1">Upload Transcript or Result Card</label>
+        <input type="file" required class="w-full border border-gray-300 rounded px-4 py-2 bg-white file:mr-4 file:py-2 file:px-4 file:border-0 file:text-sm file:font-semibold file:bg-blue-600 file:text-white hover:file:bg-blue-500" />
+      </div>
+
+      <!-- Submit Button -->
+      <div class="text-center">
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-500 font-semibold">Submit Application</button>
+      </div>
+    </form>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white p-4 text-center">
+        &copy; 2025 University. All rights reserved.
+        <div class="bg-blue-900 p-4 rounded space-y-2 text-sm">
+  <p>📧 <strong>Email:</strong> <a href="#" class="text-blue-600 hover:underline">BUETK@.edu.pk</a></p>
+  <p>📞 <strong>Phone:</strong> <a href="#" class="text-blue-600 hover:underline">+92 841 200001</a></p>
+  <p>📍 <strong>Address:</strong> BUET Khuzdar, Khuzdar, Balochistan, Pakistan</p>
+</div>
+    </footer>
+
+</body>
+</html>

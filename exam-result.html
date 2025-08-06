@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exam Results - UET Khuzdar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="../image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu"
+                        class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md">
+                        <a href="SignUp.html" class="block px-4 py-2 hover:bg-gray-100">SignUp</a>
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">login</a>
+                       
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+  <!-- Page Title -->
+  <section class="bg-blue-100 py-10 text-center">
+    <h2 class="text-4xl font-bold mb-2">Exam Results</h2>
+    <p class="text-lg text-gray-700">Check your latest semester results below.</p>
+  </section>
+
+  <!-- Results Table -->
+  <main class="container mx-auto px-4 py-10">
+    <div class="overflow-x-auto">
+      <table class="min-w-full bg-white rounded shadow">
+        <thead class="bg-blue-900 text-white">
+          <tr>
+            <th class="py-3 px-4 text-left">Course</th>
+            <th class="py-3 px-4 text-left">Code</th>
+            <th class="py-3 px-4 text-left">Semester</th>
+            <th class="py-3 px-4 text-left">Marks</th>
+            <th class="py-3 px-4 text-left">Grade</th>
+            <th class="py-3 px-4 text-left">Status</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700">
+          <tr class="border-b">
+            <td class="py-3 px-4">Computer Programming</td>
+            <td class="py-3 px-4">CS101</td>
+            <td class="py-3 px-4">Spring 2025</td>
+            <td class="py-3 px-4">85</td>
+            <td class="py-3 px-4">A</td>
+            <td class="py-3 px-4 text-green-600 font-semibold">Passed</td>
+          </tr>
+          <tr class="border-b bg-gray-50">
+            <td class="py-3 px-4">Data Structures</td>
+            <td class="py-3 px-4">CS102</td>
+            <td class="py-3 px-4">Spring 2025</td>
+            <td class="py-3 px-4">72</td>
+            <td class="py-3 px-4">B</td>
+            <td class="py-3 px-4 text-green-600 font-semibold">Passed</td>
+          </tr>
+          <tr class="border-b">
+            <td class="py-3 px-4">Operating Systems</td>
+            <td class="py-3 px-4">CS204</td>
+            <td class="py-3 px-4">Spring 2025</td>
+            <td class="py-3 px-4">60</td>
+            <td class="py-3 px-4">C</td>
+            <td class="py-3 px-4 text-green-600 font-semibold">Passed</td>
+          </tr>
+          <tr class="border-b bg-gray-50">
+            <td class="py-3 px-4">Database Systems</td>
+            <td class="py-3 px-4">CS303</td>
+            <td class="py-3 px-4">Spring 2025</td>
+            <td class="py-3 px-4">45</td>
+            <td class="py-3 px-4">D</td>
+            <td class="py-3 px-4 text-yellow-600 font-semibold">Conditional</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white p-4 text-center">
+        &copy; 2025 University. All rights reserved.
+        <div class="bg-blue-900 p-4 rounded space-y-2 text-sm">
+  <p>📧 <strong>Email:</strong> <a href="#" class="text-blue-600 hover:underline">BUETK@.edu.pk</a></p>
+  <p>📞 <strong>Phone:</strong> <a href="#" class="text-blue-600 hover:underline">+92 841 200001</a></p>
+  <p>📍 <strong>Address:</strong> BUET Khuzdar, Khuzdar, Balochistan, Pakistan</p>
+</div>
+    </footer>
+  <!-- Dropdown Menu Script -->
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('dropdownMenu').classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

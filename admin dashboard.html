@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - UET Khuzdar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #fbbf24;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Bar -->
+    <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="../image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu" class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md z-50">
+                        <a href="SignUp.html" class="block px-4 py-2 hover:bg-gray-100">SignUp</a>
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">Login</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" class="text-white block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#" class="text-white block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#" class="text-white block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="#" class="text-blue-300 block px-3 py-2 rounded-md text-base font-medium">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <div class="gradient-bg text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold mb-4">Welcome, Admin to UET Khuzdar <i class="fas fa-user-shield"></i></h1>
+                <p class="text-xl opacity-90">Your administrative dashboard for complete system management</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Stats Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center">
+                    <div class="p-3 rounded-full bg-blue-500 bg-opacity-75">
+                        <i class="fas fa-users text-white text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-sm font-medium text-gray-600">Total Users</p>
+                        <p class="text-2xl font-semibold text-gray-900">2,453</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center">
+                    <div class="p-3 rounded-full bg-green-500 bg-opacity-75">
+                        <i class="fas fa-book text-white text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-sm font-medium text-gray-600">Total Courses</p>
+                        <p class="text-2xl font-semibold text-gray-900">89</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center">
+                    <div class="p-3 rounded-full bg-yellow-500 bg-opacity-75">
+                        <i class="fas fa-graduation-cap text-white text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-sm font-medium text-gray-600">Graduates</p>
+                        <p class="text-2xl font-semibold text-gray-900">1,234</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center">
+                    <div class="p-3 rounded-full bg-red-500 bg-opacity-75">
+                        <i class="fas fa-dollar-sign text-white text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-sm font-medium text-gray-600">Revenue</p>
+                        <p class="text-2xl font-semibold text-gray-900">$45,678</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Dashboard Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left Column -->
+            <div class="lg:col-span-2 space-y-6">
+                <!-- User Management -->
+                <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-users-cog text-blue-600 text-xl mr-3"></i>
+                        <h2 class="text-xl font-semibold text-gray-900">User Management</h2>
+                    </div>
+                    <p class="text-gray-600 mb-4">Manage student and faculty accounts, permissions, and access levels.</p>
+                    <div class="flex space-x-4">
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">
+                            <i class="fas fa-plus mr-2"></i>Add User
+                        </button>
+                        <button class="bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-gray-700 transition duration-200">
+                            <i class="fas fa-list mr-2"></i>View All Users
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course Management -->
+                <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-book-open text-green-600 text-xl mr-3"></i>
+                        <h2 class="text-xl font-semibold text-gray-900">Course Management</h2>
+                    </div>
+                    <p class="text-gray-600 mb-4">Create, edit, and manage academic courses, schedules, and curricula.</p>
+                    <div class="flex space-x-4">
+                        <button class="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700 transition duration-200">
+                            <i class="fas fa-plus mr-2"></i>Add Course
+                        </button>
+                        <button class="bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-gray-700 transition duration-200">
+                            <i class="fas fa-edit mr-2"></i>Manage Courses
+                        </button>
+                    </div>
+                </div>
+
+                <!-- System Settings -->
+                <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-cogs text-purple-600 text-xl mr-3"></i>
+                        <h2 class="text-xl font-semibold text-gray-900">System Settings</h2>
+                    </div>
+                    <p class="text-gray-600 mb-4">Configure system parameters, notifications, and security settings.</p>
+                    <div class="flex space-x-4">
+                        <button class="bg-purple-600 text-white px-4 py-2 rounded-md hover:bg-purple-700 transition duration-200">
+                            <i class="fas fa-tools mr-2"></i>Settings
+                        </button>
+                        <button class="bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-gray-700 transition duration-200">
+                            <i class="fas fa-shield-alt mr-2"></i>Security
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column - Admin Profile -->
+            <div class="space-y-6">
+                <!-- Profile Card -->
+                <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-user-circle text-blue-600 text-xl mr-3"></i>
+                        <h2 class="text-xl font-semibold text-gray-900">Admin Profile</h2>
+                    </div>
+                    <div class="text-center mb-4">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i><img src="../image/logo.png" alt="Admin Profile"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Mirza Khan</h3>
+
+
+                        <p class="text-gray-600">System Administrator</p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Email:</span>
+                            <span class="text-gray-900">mirza@uetk.edu.pk</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Role:</span>
+                            <span class="text-gray-900">Super Admin</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Last Login:</span>
+                            <span class="text-gray-900">Today, 9:30 AM</span>
+                        </div>
+                    </div>
+                    <button class="w-full mt-4 bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 transition duration-200">
+                        <i class="fas fa-edit mr-2"></i>Edit Profile
+                    </button>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-bolt text-yellow-600 text-xl mr-3"></i>
+                        <h2 class="text-xl font-semibold text-gray-900">Quick Actions</h2>
+                    </div>
+                    <div class="space-y-2">
+                        <button class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition duration-200">
+                            <i class="fas fa-envelope mr-2"></i>Send Announcement
+                        </button>
+                        <button class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition duration-200">
+                            <i class="fas fa-file-alt mr-2"></i>Generate Report
+                        </button>
+                        <button class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition duration-200">
+                            <i class="fas fa-database mr-2"></i>Backup System
+                        </button>
+                        <button class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md transition duration-200">
+                            <i class="fas fa-chart-bar mr-2"></i>View Analytics
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-history text-gray-600 text-xl mr-3"></i>
+                        <h2 class="text-xl font-semibold text-gray-900">Recent Activity</h2>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                            <div>
+                                <p class="text-sm text-gray-900">User registration approved</p>
+                                <p class="text-xs text-gray-500">2 hours ago</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
+                            <div>
+                                <p class="text-sm text-gray-900">Course updated</p>
+                                <p class="text-xs text-gray-500">4 hours ago</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-yellow-500 rounded-full mr-3"></div>
+                            <div>
+                                <p class="text-sm text-gray-900">System backup completed</p>
+                                <p class="text-xs text-gray-500">1 day ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-blue-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center">
+                <p class="text-lg font-semibold mb-4">© 2025 University. All rights reserved.</p>
+                <div class="space-y-2">
+                    <div class="flex items-center justify-center">
+                        <i class="fas fa-envelope text-blue-300 mr-2"></i>
+                        <span>Email: </span>
+                        <a href="mailto:UETK@edu.pk" class="text-blue-300 hover:text-white transition duration-200">UETK@edu.pk</a>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <i class="fas fa-phone text-red-400 mr-2"></i>
+                        <span>Phone: </span>
+                        <span class="text-red-400">+92 841 200001</span>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <i class="fas fa-map-marker-alt text-red-400 mr-2"></i>
+                        <span>Address: </span>
+                        <span>BUET Khuzdar, Khuzdar, Balochistan, Pakistan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle dropdown menu
+        function toggleDropdown() {
+            const dropdown = document.getElementById('dropdown');
+            dropdown.classList.toggle('hidden');
+        }
+
+        // Toggle mobile menu
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const dropdown = document.getElementById('dropdown');
+            const button = event.target.closest('button');
+            
+            if (!button || !button.onclick || button.onclick.toString().indexOf('toggleDropdown') === -1) {
+                dropdown.classList.add('hidden');
+            }
+        });
+
+        // Add animation classes on scroll
+        window.addEventListener('scroll', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+                
+                if (isVisible) {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Initialize animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>

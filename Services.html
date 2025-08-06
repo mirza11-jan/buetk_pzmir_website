@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services - University</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+ <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="../image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu"
+                        class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md">
+                        <a href="SignUp.html" class="block px-4 py-2 hover:bg-gray-100">SignUp</a>
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">login</a>
+                        
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Hero Section -->
+
+  <section class="bg-[url('../image/services.jpg')] h-[400px] bg-cover bg-center py-20 text-center text-black">
+    <h2 class="text-4xl font-bold mb-2">UET Services</h2>
+    <p class="text-lg">We support students in every part of their academic journey</p>
+  </section>
+
+  <!-- Main + Aside Layout -->
+  <main class="container mx-auto flex flex-col md:flex-row my-12">
+    <!-- Main Content -->
+    <section class="flex-1 p-6 bg-white shadow rounded-md">
+      <h3 class="text-2xl font-semibold mb-6">Our Student & Academic Services</h3>
+
+      <!-- Services List -->
+      <div class="space-y-6">
+        <div class="bg-gray-50 p-4 rounded shadow-sm">
+          <h4 class="text-xl font-bold mb-2">Student Counseling</h4>
+          <p>We provide mental health and academic counseling to support student well-being and performance.</p>
+        </div>
+
+        <div class="bg-gray-50 p-4 rounded shadow-sm">
+          <h4 class="text-xl font-bold mb-2">Career Development Center</h4>
+          <p>Resume workshops, interview prep, internship placements, and job fairs to prepare students for careers.</p>
+        </div>
+
+        <div class="bg-gray-50 p-4 rounded shadow-sm">
+          <h4 class="text-xl font-bold mb-2">Library & Research Services</h4>
+          <p>Access to thousands of digital journals, physical books, and research assistance from trained staff.</p>
+        </div>
+
+        <div class="bg-gray-50 p-4 rounded shadow-sm">
+          <h4 class="text-xl font-bold mb-2">IT Support</h4>
+          <p>Help desk support for student portals, campus Wi-Fi, online learning tools, and more.</p>
+        </div>
+
+        <div class="bg-gray-50 p-4 rounded shadow-sm">
+          <h4 class="text-xl font-bold mb-2">Financial Aid & Scholarships</h4>
+          <p>Information and support for applying to scholarships, grants, and financial assistance programs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aside -->
+     <aside class="md:w-1/3 p-4 bg-white shadow-md rounded-md md:ml-4 mt-6 md:mt-0 ">
+            <h3 class="text-xl font-bold mb-2">Latest News</h3>
+            <ul class="list-disc pl-5 space-y-2">
+                <li>📢 Admissions Open for Fall 2025</li>
+                <li>🧪 AI Lab Inaugurated</li>
+                <li>📅 Guest Lecture on Future of Education</li>
+                <li>🏫 Balochistan Education Endowment Fund (BEEF) Scholarship</li>
+                <li>📢 Job Opportunities – Lecturer (Education)</li>
+                <li>🎓 Admissions Open in Master’s Programs (Spring 2025)</li>
+            </ul>
+
+            <h3 class="text-xl font-bold mt-6 mb-2">Quick Links</h3>
+            <ul class="list-none space-y-2">
+                <li><a href="portal.html" class="text-blue-700 hover:underline">Student Portal</a></li>
+                <li><a href="library.html" class="text-blue-700 hover:underline">Library</a></li>
+                <li><a href="contect.html" class="text-blue-700 hover:underline">Contact Us</a></li>
+                <li><a href="" class="text-blue-700 hover:underline">Contact Us</a></li>
+                <li><a href="#" class="text-blue-700 hover:underline">join us</a></li>
+                <li><a href="#" class="text-blue-700 hover:underline">info</a></li>
+                <li><a href="#" class="text-blue-700 hover:underline">depart</a></li>
+                <li><a href="#" class="text-blue-700 hover:underline">admin</a></li>
+                <li><a href="#" class="text-blue-700 hover:underline">charmain</a></li>
+                <li><a href="#" class="text-blue-700 hover:underline">more</a></li>
+            </ul>
+        </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white p-4 text-center">
+        &copy; 2025 University. All rights reserved.
+        <div class="bg-blue-900 p-4 rounded space-y-2 text-sm">
+  <p>📧 <strong>Email:</strong> <a href="#" class="text-blue-600 hover:underline">BUETK@.edu.pk</a></p>
+  <p>📞 <strong>Phone:</strong> <a href="#" class="text-blue-600 hover:underline">+92 841 200001</a></p>
+  <p>📍 <strong>Address:</strong> BUET Khuzdar, Khuzdar, Balochistan, Pakistan</p>
+</div>
+    </footer>
+
+  <!-- Dropdown Script -->
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('dropdownMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!-- not use this apge -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - University</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="../image/logo.png" alt="UET Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold">UET Khuzdar</span>
+            </div>
+
+            <nav class="flex items-center space-x-6">
+                <a href="index.html" class="hover:underline">Home</a>
+                <a href="about.html" class="hover:underline">About</a>
+                <a href="Services.html" class="hover:underline">Services</a>
+                <a href="dashboard.html" class="hover:underline">dashboard</a>
+
+
+                <!-- Three-dot menu -->
+                <div class="relative">
+                    <button id="menuBtn" class="text-white hover:text-gray-200">
+                        &#8942;
+                    </button>
+                    <div id="dropdownMenu"
+                        class="hidden absolute right-0 mt-2 w-40 bg-white text-black shadow-lg rounded-md">
+                        <a href="SignUp.html" class="block px-4 py-2 hover:bg-gray-100">SignUp</a>
+                        <a href="login.html" class="block px-4 py-2 hover:bg-gray-100">login</a>
+                        
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-100 py-10 text-center">
+    <h2 class="text-4xl font-bold text-blue-900">Buetk khuzdar</h2>
+    <p class="text-lg text-gray-700 mt-2">Cantact with the buet khuzdar</p>
+  </section>
+
+  <!-- Contact Section -->
+  <main class="container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+    <!-- Contact Form -->
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="text-2xl font-semibold mb-6">Send Us a Message</h3>
+      <form id="contact-form" class="space-y-5">
+        <div>
+          <label class="block mb-1 font-medium">Full Name</label>
+          <input type="text" name="name" required
+            class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Email</label>
+          <input type="email" name="email" required
+            class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Subject</label>
+          <input type="text" name="subject" required
+            class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Message</label>
+          <textarea name="message" rows="5" required
+            class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+
+        <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-500">Send Message</button>
+      </form>
+
+    </div>
+
+    <!-- Contact Info -->
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+      <ul class="space-y-4 text-gray-700">
+        <li>
+          <strong>📍 Address:</strong><br>
+          BUETK Campus, Pakistan
+        </li>
+        <li>
+          <strong>📞 Phone:</strong><br>
+          +92 300 1234567
+        </li>
+        <li>
+          <strong>✉️ Email:</strong><br>
+          info@university.edu.pk
+        </li>
+        <li>
+          <strong>🕒 Office Hours:</strong><br>
+          Mon - Fri: 9 AM – 5 PM
+        </li>
+      </ul>
+
+      <!-- Map Placeholder (optional) -->
+      <div class="mt-6">
+        <iframe class="w-full h-48 rounded" frameborder="0" style="border:0"
+          src="https://www.google.com/maps/place/Balochistan+University+of+Engineering+and+Technology+Khuzdar/@27.8179735,66.6286314,17z/data=!3m1!4b1!4m6!3m5!1s0x3ecb76056f8b1dc5:0x95ab75585b9100c6!8m2!3d27.8179688!4d66.6312063!16s%2Fm%2F02wb086?entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white p-4 text-center">
+    &copy; 2025 University. All rights reserved.
+    <div class="bg-blue-900 p-4 rounded space-y-2 text-sm">
+      <p>📧 <strong>Email:</strong> <a href="#" class="text-blue-600 hover:underline">BUETK@.edu.pk</a></p>
+      <p>📞 <strong>Phone:</strong> <a href="#" class="text-blue-600 hover:underline">+92 841 200001</a></p>
+      <p>📍 <strong>Address:</strong> BUET Khuzdar, Khuzdar, Balochistan, Pakistan</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
